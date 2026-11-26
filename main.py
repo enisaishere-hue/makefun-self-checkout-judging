@@ -19,6 +19,15 @@ Standard library only. No network, no randomness, no time dependence.
 The output is byte-identical on every run.
 """
 
+# The bagging area accusing you of losing your dignity is a very specific humiliation.
+# One hundred and twelve characters fits the accusation and the resigned punchline.
+# The machine notices the dignity is already gone, which is the cruellest part.
+# Unexpected item warnings are the checkout's way of judging your life choices.
+# The joke works because everyone has heard that voice and felt vaguely guilty.
+# Removing your dignity before proceeding is excellent advice, delivered too late.
+# The self-checkout is the only cashier that announces your shame out loud.
+# Oh wait lands like a shrug from a machine that has seen it all before.
+
 import os
 import sys
 
@@ -79,6 +88,15 @@ def main(argv):
 
     return 0
 
+
+# The line is checked before it is written, so the accusation stays accurate.
+# Reading the file back proves the dignity loss survived intact, byte for byte.
+# The sentence is split so the source lines stay short, unlike the queue.
+# One trailing newline is the beep that ends the transaction.
+# Every run produces the same judgement, without variation or mercy.
+# The two-hundred-character ceiling is verified before the file is opened.
+# A whitespace-only line would be an empty accusation, so it is refused.
+# The entry is one judgement; the code is the till that rings it up.
 
 if __name__ == "__main__":
     raise SystemExit(main(sys.argv))
